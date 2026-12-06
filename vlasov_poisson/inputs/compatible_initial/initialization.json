@@ -1,0 +1,747 @@
+{
+  "seconds": 120.8013607999892,
+  "final_factor_loss": 5.655069003669757e-10,
+  "lbfgs_closure_calls": 11439,
+  "history": [
+    {
+      "stage": "Adam",
+      "iteration": 1,
+      "loss": 31.583698768502277
+    },
+    {
+      "stage": "Adam",
+      "iteration": 101,
+      "loss": 0.024064208051180046
+    },
+    {
+      "stage": "Adam",
+      "iteration": 201,
+      "loss": 0.007081094895450929
+    },
+    {
+      "stage": "Adam",
+      "iteration": 301,
+      "loss": 0.0038897242541044465
+    },
+    {
+      "stage": "Adam",
+      "iteration": 401,
+      "loss": 0.0025895391251927738
+    },
+    {
+      "stage": "Adam",
+      "iteration": 501,
+      "loss": 0.0018935376065039478
+    },
+    {
+      "stage": "Adam",
+      "iteration": 601,
+      "loss": 0.0014641566874308725
+    },
+    {
+      "stage": "Adam",
+      "iteration": 701,
+      "loss": 0.001173727875290268
+    },
+    {
+      "stage": "Adam",
+      "iteration": 801,
+      "loss": 0.0009645930332552591
+    },
+    {
+      "stage": "Adam",
+      "iteration": 901,
+      "loss": 0.0008073572633096149
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1001,
+      "loss": 0.0006854425450769296
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1101,
+      "loss": 0.0005886924630733241
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1201,
+      "loss": 0.0005104801936566429
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1301,
+      "loss": 0.00045169679532902466
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1401,
+      "loss": 0.00039288351579165506
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1501,
+      "loss": 0.0014825459113446393
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1601,
+      "loss": 0.00040650563917984126
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1701,
+      "loss": 0.0002780009172859448
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1801,
+      "loss": 0.0002569868548692293
+    },
+    {
+      "stage": "Adam",
+      "iteration": 1901,
+      "loss": 0.00022582206608470567
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2001,
+      "loss": 0.0011615407040280851
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2101,
+      "loss": 0.00019177834238321247
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2201,
+      "loss": 0.0012346587622584886
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2301,
+      "loss": 0.00016856267147869895
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2401,
+      "loss": 0.0001490284579927729
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2501,
+      "loss": 0.0003751572131422914
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2601,
+      "loss": 0.0001203914621638386
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2701,
+      "loss": 0.0001634681352529429
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2801,
+      "loss": 0.0003904251970433684
+    },
+    {
+      "stage": "Adam",
+      "iteration": 2901,
+      "loss": 9.866843171443374e-05
+    },
+    {
+      "stage": "Adam",
+      "iteration": 3000,
+      "loss": 8.756329212673383e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 100,
+      "loss": 5.466448330703856e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 200,
+      "loss": 4.060493752460953e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 300,
+      "loss": 3.250551279155524e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 400,
+      "loss": 2.7320993554051907e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 500,
+      "loss": 2.2448414262605504e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 600,
+      "loss": 1.872228796909911e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 700,
+      "loss": 1.5652769253392277e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 800,
+      "loss": 1.3684525234607273e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 900,
+      "loss": 1.216607212215576e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1000,
+      "loss": 1.0951593520486987e-05
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1100,
+      "loss": 9.80945320627865e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1200,
+      "loss": 8.905359311057379e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1300,
+      "loss": 8.05298569160025e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1400,
+      "loss": 7.361833787943918e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1500,
+      "loss": 6.69972743496254e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1600,
+      "loss": 6.150567909577421e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1700,
+      "loss": 5.660377615419161e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1800,
+      "loss": 5.2738953813169924e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 1900,
+      "loss": 4.926587812842705e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2000,
+      "loss": 4.5974967169445205e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2100,
+      "loss": 4.239992320096113e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2200,
+      "loss": 3.918139320257174e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2300,
+      "loss": 3.6837563954852848e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2400,
+      "loss": 3.4320035550186582e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2500,
+      "loss": 3.2531112723538917e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2600,
+      "loss": 3.110294834920998e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2700,
+      "loss": 2.9353865408031166e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2800,
+      "loss": 2.769093494583097e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 2900,
+      "loss": 2.609932460306732e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3000,
+      "loss": 2.4838446682051455e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3100,
+      "loss": 2.3754552943641596e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3200,
+      "loss": 2.242583094282067e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3300,
+      "loss": 2.1272534446009894e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3400,
+      "loss": 2.0331988936186877e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3500,
+      "loss": 1.92174421697285e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3600,
+      "loss": 1.8172071079068815e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3700,
+      "loss": 1.7342533245397543e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3800,
+      "loss": 1.6482970082317242e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 3900,
+      "loss": 1.5623305924722711e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4000,
+      "loss": 1.4974125157315938e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4100,
+      "loss": 1.436340668960957e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4200,
+      "loss": 1.3717215075514603e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4300,
+      "loss": 1.312347406814786e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4400,
+      "loss": 1.262911475684944e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4500,
+      "loss": 1.2127153478972064e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4600,
+      "loss": 1.1757753455508853e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4700,
+      "loss": 1.1346409462367737e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4800,
+      "loss": 1.0969857847695236e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 4900,
+      "loss": 1.0647706776831725e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5000,
+      "loss": 1.0329308371582338e-06
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5100,
+      "loss": 9.989688835750957e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5200,
+      "loss": 9.705975611949408e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5300,
+      "loss": 9.37556962110817e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5400,
+      "loss": 9.087363007366882e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5500,
+      "loss": 8.752139787495135e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5600,
+      "loss": 8.497918997567422e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5700,
+      "loss": 8.230421126849183e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5800,
+      "loss": 7.983785196994052e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 5900,
+      "loss": 7.749183654572748e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6000,
+      "loss": 7.561838819013482e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6100,
+      "loss": 7.355705190859454e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6200,
+      "loss": 7.158942953874482e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6300,
+      "loss": 7.004634742017694e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6400,
+      "loss": 6.823591467892767e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6500,
+      "loss": 6.624902042163537e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6600,
+      "loss": 6.44783722805084e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6700,
+      "loss": 6.323212366237005e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6800,
+      "loss": 6.209109305445e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 6900,
+      "loss": 6.188780622047191e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7000,
+      "loss": 6.178601913618386e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7100,
+      "loss": 6.170568745948272e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7200,
+      "loss": 6.163641322312363e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7300,
+      "loss": 6.157425346469115e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7400,
+      "loss": 6.151625860568629e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7500,
+      "loss": 6.146303672827307e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7600,
+      "loss": 6.141301570345131e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7700,
+      "loss": 6.136562149888359e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7800,
+      "loss": 6.132044228195741e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 7900,
+      "loss": 6.127716855693262e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8000,
+      "loss": 6.123555984787868e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8100,
+      "loss": 6.119542458606706e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8200,
+      "loss": 6.115660715533958e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8300,
+      "loss": 6.111897911557735e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8400,
+      "loss": 6.108243301934417e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8500,
+      "loss": 6.104687792077228e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8600,
+      "loss": 6.101223603440333e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8700,
+      "loss": 6.097844020130778e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8800,
+      "loss": 6.094490493989636e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 8900,
+      "loss": 6.091255930455464e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9000,
+      "loss": 6.088092699353996e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9100,
+      "loss": 6.084996171509972e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9200,
+      "loss": 6.081962290472631e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9300,
+      "loss": 6.078987470975149e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9400,
+      "loss": 6.076068518916923e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9500,
+      "loss": 6.073202567750875e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9600,
+      "loss": 6.07038702764604e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9700,
+      "loss": 6.067619544506409e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9800,
+      "loss": 6.064897966701894e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 9900,
+      "loss": 6.062220317866596e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10000,
+      "loss": 6.059584774494748e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10100,
+      "loss": 6.05698964734719e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10200,
+      "loss": 6.054433365904183e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10300,
+      "loss": 6.051870255611921e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10400,
+      "loss": 6.049382169650873e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10500,
+      "loss": 6.04693033889025e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10600,
+      "loss": 6.044513160105505e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10700,
+      "loss": 6.042129200435495e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10800,
+      "loss": 6.039777165741294e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 10900,
+      "loss": 6.037455876160885e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 11000,
+      "loss": 6.035164247162485e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 11100,
+      "loss": 6.032901274744554e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 11200,
+      "loss": 6.030666023778315e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 11300,
+      "loss": 6.028457618770022e-07
+    },
+    {
+      "stage": "LBFGS",
+      "iteration": 11400,
+      "loss": 6.026275236450428e-07
+    }
+  ],
+  "method": "factorwise_supervised_Adam_LBFGS",
+  "defect_regularization": false,
+  "target_family": "cancel_pairs",
+  "pair_amplitude": 0.1,
+  "linear_output_rcond": 1e-08,
+  "independent_output_parameters_during_evolution": true,
+  "refined_initial_relative_l2": 7.094682820112489e-06,
+  "refined_initial_field_relative_l2": 1.51540808371056e-07,
+  "validation_quadrature": {
+    "nx": 128,
+    "velocity_cells": 64,
+    "velocity_order": 8,
+    "vmax": 6.0,
+    "length": 12.566370614359172
+  }
+}

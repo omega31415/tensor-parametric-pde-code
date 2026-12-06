@@ -1,0 +1,71 @@
+{
+  "gn": {
+    "pd": 2500,
+    "n_opt": 300,
+    "num_update": 7200,
+    "solver_iter": 10,
+    "linear_max_iter": 40,
+    "linear_accept_inexact": true,
+    "num_search": 96,
+    "n_wd": 100,
+    "wd": 1e-09,
+    "rcond": 1e-11,
+    "rcond2": 5e-14,
+    "rcond3": 1e-11,
+    "rcond4": 5e-14,
+    "tol": 1e-13,
+    "mu": 1.0,
+    "rho": 10.0,
+    "scheme": "Nys",
+    "qq1": 25.0,
+    "qq2": 3.0,
+    "linear_rtol": 0,
+    "linear_atol": 1e-13,
+    "checkpoint_every": 25
+  },
+  "adam_lbfgs": {
+    "adam_steps": 50000,
+    "adam_lr": 0.005,
+    "adam_checkpoint_every": 1000,
+    "lbfgs_stage_steps": 10000,
+    "lbfgs_lr_1": 0.1,
+    "lbfgs_lr_2": 0.01,
+    "lbfgs_max_iter": 20,
+    "lbfgs_checkpoint_every": 100
+  },
+  "evolution": {
+    "linear_solver": "direct",
+    "linear_rtol": 1e-10,
+    "linear_atol": 0,
+    "num_update": 7450,
+    "tol": 1e-14,
+    "quadrature_order": 16,
+    "quadrature_partitions": 60
+  },
+  "short": {
+    "dt": 0.001,
+    "final": 0.005,
+    "lambda_evo": [
+      1e-12,
+      1e-11,
+      1e-10,
+      1e-09,
+      1e-08,
+      1e-07,
+      1e-06,
+      1e-05,
+      0.0001
+    ]
+  },
+  "long": {
+    "dt": 0.0005,
+    "final": 4,
+    "lambda_evo": 1e-12,
+    "times": [
+      0,
+      2,
+      4
+    ],
+    "snapshot_every": 1000
+  }
+}

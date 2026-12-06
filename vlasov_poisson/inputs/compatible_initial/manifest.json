@@ -1,0 +1,67 @@
+{
+  "config": {
+    "seed": 31415,
+    "alpha": 0.01,
+    "cpu_threads": 4,
+    "log_every": 10,
+    "model": {
+      "rank": 55,
+      "width": 40,
+      "layers": 4,
+      "harmonics": 6,
+      "vmax": 6.0,
+      "length": 12.566370614359172
+    },
+    "quadrature": {
+      "nx": 64,
+      "velocity_cells": 32,
+      "velocity_order": 8,
+      "vmax": 6.0,
+      "length": 12.566370614359172
+    },
+    "poisson": {
+      "terms": 160,
+      "tolerance": 1e-10
+    },
+    "initialization": {
+      "adam_steps": 3000,
+      "adam_lr": 0.003,
+      "lbfgs_steps": 10000,
+      "target_family": "cancel_pairs",
+      "pair_amplitude": 0.1,
+      "linear_output_rcond": 1e-08
+    },
+    "linear_solver": {
+      "ridge": 1e-06,
+      "rtol": 1e-05,
+      "atol": 1e-12,
+      "max_iter": 1000,
+      "refresh": 50,
+      "paper_br_rank": 64,
+      "sketch_seed": 123
+    },
+    "time": {
+      "dt": 0.003125,
+      "final": 10.0,
+      "integrator": "rk4"
+    }
+  },
+  "source_sha256": {
+    "gram.py": "8a58d775ce0847ebcb3763751cf062b7cca3f9a017c89b41ee41d909d617730e",
+    "initialization_targets.py": "426dd24cfad1f58acd0c86c4f314bc5935e59bdc78f09ba22baf139c316540db",
+    "model.py": "15300b425664c9febb5d2e19c5b7da09b7511db0c72dcdacd573e820e8d32662",
+    "paper_br.py": "a33a04cc905d86c8e2d0a4d3b888e81280ddd8a3f89291b4e03dd52e45f7fc2d",
+    "physics.py": "54803ee4ffab052d4841fbc63737932c5700422171a1890f867f25d91e09ad88",
+    "run.py": "53369dc0e668786c50ce674afc7218d1570bb5d71787616c0d332317d7335c72",
+    "burgers/quadrature.py": "051d0b48423f2d55ddd2f6ef8e08e65d66713192c5a8b7ebe780f2c2fb0790be",
+    "burgers/br_pcg.py": "882aec125eea808ca4f46c93126a18ef8a8d8e5b7dc253f64bef3f248bbbb3b1"
+  },
+  "python": "3.11.14 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 18:30:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "torch": "2.10.0+cu130",
+  "device": "cpu",
+  "parameter_count": 30780,
+  "gpu": null,
+  "poisson_multiplier_relative_error": 1.0005651862599052e-10,
+  "scope": "TNN_Dirac_Frenkel_with_reference_physical_problem_not_reference_integrator"
+}

@@ -1,0 +1,2 @@
+# The VP launcher verifies the exact bytes of its production sources and inputs.
+* -text

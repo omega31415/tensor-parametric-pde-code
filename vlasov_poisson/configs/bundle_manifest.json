@@ -1,0 +1,21 @@
+{
+  "files": {
+    "vlasov_poisson/src/cached_operator.py": "01ac7b18de74b9ec5ae296a33d6c7b59d40c07679232e1a0edb12573baec9618",
+    "vlasov_poisson/src/fork_initial.py": "6a6c6a3cd6169bb6b357a3d5c50772624ffe4811af98418a941450c540a1df90",
+    "vlasov_poisson/src/gram.py": "8a58d775ce0847ebcb3763751cf062b7cca3f9a017c89b41ee41d909d617730e",
+    "vlasov_poisson/src/initialization_targets.py": "426dd24cfad1f58acd0c86c4f314bc5935e59bdc78f09ba22baf139c316540db",
+    "vlasov_poisson/src/launch_archived.py": "ba0f6e3c7b0a02d09f033633b589a6cd324860d415c581c7847c888694e6b29e",
+    "vlasov_poisson/src/model.py": "15300b425664c9febb5d2e19c5b7da09b7511db0c72dcdacd573e820e8d32662",
+    "vlasov_poisson/src/optimized_backend.py": "9559033d28c4298c23b123d6078a14313a3ba110d292855820ae20d1234b33f5",
+    "vlasov_poisson/src/optimized_launch.py": "1d8ace6518116ecc5fc145a465d6cbded886774d25ca90d0a134a571c817bd49",
+    "vlasov_poisson/src/paper_br.py": "59d3f72a0b73db07328f170ab767cbc16a29a20b8044dbcc0a582987768f8948",
+    "vlasov_poisson/src/physics.py": "43fc008b6840869e330a143d4c598975b3222c4c39b626e2a3be74dd45a49edd",
+    "vlasov_poisson/src/run.py": "921d3ad42a005f24dd05576fbc8b40943bcb0ffcffffbfce569b087867102c5e",
+    "burgers/src/br_pcg.py": "882aec125eea808ca4f46c93126a18ef8a8d8e5b7dc253f64bef3f248bbbb3b1",
+    "burgers/src/quadrature.py": "051d0b48423f2d55ddd2f6ef8e08e65d66713192c5a8b7ebe780f2c2fb0790be",
+    "vlasov_poisson/configs/production_base.json": "9ad2a0224010dc183cc0e8d32e9c668ffee100d4c9128228781197ff5ab2ce2e",
+    "vlasov_poisson/inputs/compatible_initial/initial.pt": "6efc1ef4c1594d2b77273d0adf7386c2f3b973dfff863f155472e402219bc84e",
+    "vlasov_poisson/inputs/compatible_initial/manifest.json": "a1246e378a8473ad9778db24e361bc2e2310e04081fc8e1a553c15d7c8afa574",
+    "vlasov_poisson/inputs/compatible_initial/initialization.json": "b361fc72f0054ba98aacbfce7c0079be69626059f8e5f3963be7881efc70cd5c"
+  }
+}

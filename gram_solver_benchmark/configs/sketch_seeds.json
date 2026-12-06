@@ -1,0 +1,74 @@
+[
+  {
+    "system": "hyp7950",
+    "local_rank": 16,
+    "ridge": 1e-07,
+    "seed": 20260802
+  },
+  {
+    "system": "hyp7950",
+    "local_rank": 24,
+    "ridge": 1e-07,
+    "seed": 20260802
+  },
+  {
+    "system": "hyp7950",
+    "local_rank": 32,
+    "ridge": 1e-07,
+    "seed": 20260802
+  },
+  {
+    "system": "hyp7950",
+    "local_rank": 16,
+    "ridge": 1e-05,
+    "seed": 20260802
+  },
+  {
+    "system": "hyp7950",
+    "local_rank": 24,
+    "ridge": 1e-05,
+    "seed": 20260802
+  },
+  {
+    "system": "hyp7950",
+    "local_rank": 32,
+    "ridge": 1e-05,
+    "seed": 20260802
+  },
+  {
+    "system": "ns3030",
+    "local_rank": 128,
+    "ridge": 0.0001,
+    "seed": 25260817
+  },
+  {
+    "system": "ns3030",
+    "local_rank": 256,
+    "ridge": 0.0001,
+    "seed": 27260823
+  },
+  {
+    "system": "ns3030",
+    "local_rank": 384,
+    "ridge": 0.0001,
+    "seed": 27260823
+  },
+  {
+    "system": "ns3030",
+    "local_rank": 128,
+    "ridge": 0.01,
+    "seed": 25260817
+  },
+  {
+    "system": "ns3030",
+    "local_rank": 256,
+    "ridge": 0.01,
+    "seed": 27260823
+  },
+  {
+    "system": "ns3030",
+    "local_rank": 384,
+    "ridge": 0.01,
+    "seed": 27260823
+  }
+]
